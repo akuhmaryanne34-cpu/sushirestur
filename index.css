@@ -1,0 +1,501 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+.logo{
+    color: white;
+    font-size: clamp(1.2rem, 5vw, 1.5rem);
+    font-style: oblique;
+    font-weight: 600;
+    cursor: pointer;
+    font-family: 'rosca',serif;
+}
+.fa-utensils{
+    color: #ff5722;
+}
+header {
+    width: 100%;
+    height: 50px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+   padding: 0 20px;
+    /* transform: none; */
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    gap: 2rem;
+
+}
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li a {
+    font-size: clamp(1rem, 5vw, 1.1rem);
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a:hover{
+    color: gray;
+}
+
+.btn-box button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 5px;
+    background: #ff5722;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-box button:hover {
+    background: rgba(255, 87, 34, 0.50);
+}
+
+.drop {
+    display: none;
+    flex-direction: column;
+    justify-content: space-between;
+    width: 25px;
+    height: 20px;
+    cursor: pointer;
+}
+
+.drop div {
+    height: 3px;
+    background: white;
+    border-radius: 3px;
+}
+
+
+a {
+    position: relative;
+    text-decoration: none;
+    font-family: 'poppins', sans-serif;
+    color: #ebe9e9;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    padding: 0 10px;
+}
+
+a::after {
+    content: "";
+    position: absolute;
+    background-color: white;
+    height: 3px;
+    width: 0;
+    left: 0;
+    bottom: -10px;
+    transition: 0.3s;
+}
+
+a:hover {
+    color:  #ff5722;
+}
+
+a:hover::after {
+    width: 100%;
+}
+main{
+    width: 100%;
+    height: 100vh;
+    background-image: url("hero.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: color-dodge;
+    background-color: rgba(0, 0, 0, 0.441);
+}
+
+main section{
+    width: 100%;
+    height: calc(100vh - 70px);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 5rem;
+    align-items: flex-start;
+    color: white;
+    padding-left: 10%;
+}
+main section h1{
+    font-size: clamp(2.5rem, 5vw, 3.5rem);
+    letter-spacing: 0.1rem;
+}
+main section h1 span{
+    letter-spacing: 0.5rem;
+}
+main section .text-box{
+     padding: 10px;
+     white-space: normal;
+     word-wrap: break-word;
+     overflow-wrap: break-word;
+}
+main section .text-box p{ 
+   padding: 15px 0;
+   font-size: clamp(0.8rem, 5vw, 1.2rem);
+   font-style: italic;
+   letter-spacing: 2px;
+}
+main section button{
+    background: #ff5722;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    animation: active 1.7s linear infinite alternate;
+}
+main section button:hover{
+    background: rgba(255, 87, 34, 0.75);
+    animation-play-state: paused;
+}
+
+@keyframes active {
+    from{
+        scale: 0.9;
+
+    } to{
+    scale: 1.2;
+          }
+}
+.card-section{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("background2.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-blend-mode: color-dodge;
+    background-color: rgba(0, 0, 0, 0);
+    padding: 1rem;
+}
+.card-section h1, .card-section h3{
+   font-size: clamp(1.5rem, 5vw, 2.5rem); 
+   text-align: center ;
+   font-family: 'papyrus';
+}
+.card-section h3{
+    color: #fff;
+}
+.card-section p{
+    font-size: 1rem;
+    text-align: center;
+}
+.grid-box{
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1rem;
+    align-items: center;
+    padding: 2rem;
+    margin: auto;
+}
+
+.grid-box .card{
+    width: 250px;
+    height: 200px;
+    border-radius: 12px;
+    background-color: white;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.12),
+    0 6px 20px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease-in-out;
+    overflow: hidden;
+    cursor: pointer;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    transition: all 0.3s ease-in-out;
+}
+
+.grid-box .card:nth-child(2),
+.grid-box .card:nth-child(3){
+    padding: 0 1rem;
+}
+
+.grid-box .card:hover {
+    transform: translateY(-6px) scale(1.03); /* lift + slight zoom */
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2),
+    0 12px 40px rgba(0, 0, 0, 0.15); /* stronger shadow */
+}
+
+.grid-box .card p {
+    margin: 0.25rem 0;
+    font-size: 0.9rem;
+    color: #333;
+    line-height: 1.4;
+}
+
+.grid-box .card p.title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: #111;
+}
+
+.grid-box .card div{
+    display: flex;
+    align-content: center;
+    justify-content: space-around;
+}
+
+.grid-box .card p.subtitle {
+    font-size: 0.9rem;
+    color: #666;
+}
+
+.grid-box .card button {
+    padding: 0.4rem 0.8rem;
+    border: none;
+    border-radius: 6px;
+    background: #111;
+    color: #fff;
+    font-size: 0.85rem;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+.grid-box .card button:hover {
+    background: #333;
+}
+
+.grid-box .card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.text-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.text-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.text-card .icon {
+    font-size: 1.8rem;
+    color: #e4572e;
+    margin-bottom: 0.5rem;
+}
+
+.text-card h3 {
+    font-size: 1.2rem;
+    font-weight: 600;
+    margin: 0.5rem 0;
+    color: #222;
+}
+
+.text-card p {
+    font-size: 0.9rem;
+    color: #555;
+    line-height: 1.5;
+    margin-bottom: 0.8rem;
+}
+
+.text-card .note {
+    font-size: 0.8rem;
+    color: #888;
+}
+
+/* Image Card */
+.image-card {
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: all 0.3s ease;
+}
+
+.image-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.image-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+.third-section{
+    width: 100%;
+    height: 100vh;
+    background-image: url("background3.jpg");
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 1rem; 
+}
+
+.third-section{
+    width: 100%;
+    min-height: 100vh;
+    background-image: url("background3.jpg");
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    display: flex;
+    position: relative;
+    align-items: flex-start;
+    justify-content: center;
+    gap: 2rem;
+    flex-direction: column;
+    color: white;
+    padding-left: 10%;
+}
+
+.third-section h1{
+    font-size: clamp(2rem, 5vw, 3.5rem);
+    letter-spacing: 0.2rem;
+}
+
+.third-section .text-box{
+    padding: 10px;
+    white-space: normal;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.third-section .text-box p{
+    padding: 10px 0;
+    font-size: clamp(0.8rem, 5vw, 1.2rem);
+    font-style: normal;
+    font-weight: 600;
+    letter-spacing: 2px;
+    line-height: 25px;
+    font-family: 'MingLiU_HKSCS-ExtB';
+}
+
+.third-section button{
+    background: #ff5722;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+    animation: active 1.7s linear infinite alternate;
+}
+.third-section button:hover{
+    background: rgba(255, 87, 34, 0.75);
+    animation-play-state: paused;
+}
+.bottom-box{
+    background-color: #fff;
+    width: 80%;
+    height: 10vh;
+    position: absolute;
+    bottom: 0;
+    border-radius: 10px 10px 0 0 ;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    color: #030303;
+}
+
+.bottom-box div p{
+    font-size: clamp(0.5rem, 5vw, 1.0rem);
+    font-family: 'MingLiU_HKSCS-';
+    font-weight: 600;
+}
+
+.bottom-box div:nth-child(2){
+    background-color: rgba(255, 87, 34);
+    padding: 0.6rem 1rem;
+    border-radius: 20px;
+    text-align: center;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 800px) {
+    nav {
+        display: flex;
+        position: absolute;
+        z-index: 10;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        flex-direction: column;
+        background-color: rgba(30, 30, 30, 0.54);
+        transform: translateY(-100%);
+        transition: transform 0.5s ease-in-out;
+        padding-top: 70px;
+    }
+
+    nav ul {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    nav ul li a{
+        font-size: 1rem;
+    }
+
+    .drop {
+        display: flex;
+        z-index: max(999);
+    }
+
+    .ShowNav{
+    transform: translateY(0%);
+}
+.stopScroll{
+    overflow: hidden;
+}
+main section{
+    gap: 2rem;
+}
+main section .text-box p{
+    line-height: 25px;
+}
+.bottom-box{
+    flex-direction: column;
+    height: auto;
+    gap: 0rem;
+    padding: 0.5rem;
+}
+
+}
+@media (max-width: 620px) {
+    .grid-box {
+        grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    }
+    .grid-box .card{
+        width: 100%;
+    }
+}

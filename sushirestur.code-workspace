@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "."
+		},
+		{
+			"path": "../icons-1.11.3"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "sushirestur"
+	}
+}
